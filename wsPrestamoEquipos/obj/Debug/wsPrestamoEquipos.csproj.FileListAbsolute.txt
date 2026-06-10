@@ -1,0 +1,10 @@
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\wsPrestamoEquipos\wsPrestamoEquipos\wsPrestamoEquipos\bin\wsPrestamoEquipos.dll
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\wsPrestamoEquipos\wsPrestamoEquipos\wsPrestamoEquipos\bin\wsPrestamoEquipos.pdb
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\wsPrestamoEquipos\wsPrestamoEquipos\wsPrestamoEquipos\obj\Debug\wsPrestamoEquipos.csprojResolveAssemblyReference.cache
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\wsPrestamoEquipos\wsPrestamoEquipos\wsPrestamoEquipos\obj\Debug\wsPrestamoEquipos.dll
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\wsPrestamoEquipos\wsPrestamoEquipos\wsPrestamoEquipos\obj\Debug\wsPrestamoEquipos.pdb
+C:\Users\usuario\Desktop\wsPrestamoEquipos\wsPrestamoEquipos\bin\wsPrestamoEquipos.dll
+C:\Users\usuario\Desktop\wsPrestamoEquipos\wsPrestamoEquipos\bin\wsPrestamoEquipos.pdb
+C:\Users\usuario\Desktop\wsPrestamoEquipos\wsPrestamoEquipos\obj\Debug\wsPrestamoEquipos.dll
+C:\Users\usuario\Desktop\wsPrestamoEquipos\wsPrestamoEquipos\obj\Debug\wsPrestamoEquipos.pdb
+C:\Users\usuario\Desktop\wsPrestamoEquipos\wsPrestamoEquipos\obj\Debug\wsPrestamoEquipos.csprojResolveAssemblyReference.cache
